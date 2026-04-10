@@ -1,0 +1,20 @@
+name: classlang-lab
+
+services:
+  translator:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace
+    command: ["run", "/workspace/examples/valid/basic.example"]
+
+  tests:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    working_dir: /workspace
+    volumes:
+      - ..:/workspace
+    command: ["test"]

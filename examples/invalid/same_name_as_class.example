@@ -1,0 +1,4 @@
+// error: field name matches class name
+class Broken {
+  public int Broken;
+}

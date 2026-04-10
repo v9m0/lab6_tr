@@ -1,0 +1,11 @@
+build/
+cmake-build/
+generated/
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+Testing/
+cmake_install.cmake
+compile_commands.json
+.idea
+/tools

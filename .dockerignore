@@ -1,0 +1,11 @@
+build
+cmake-build
+generated
+tools
+vendor
+out
+__pycache__
+.idea
+CMakeCache.txt
+CMakeFiles
+Testing

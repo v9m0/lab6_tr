@@ -1,0 +1,5 @@
+// error: duplicate field
+class Broken {
+  public int x;
+  private str x;
+}
